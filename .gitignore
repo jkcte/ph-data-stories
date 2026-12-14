@@ -1,0 +1,16 @@
+# Local data and generated extracts; never commit
+/data/
+/raw/
+/processed/
+/downloads/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sqlite
+*.db
+.ipynb_checkpoints/
+.env
+.env.*
